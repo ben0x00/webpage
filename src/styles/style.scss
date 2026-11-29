@@ -111,7 +111,7 @@ body {
 
 #app-container {
   display: grid;
-  min-height: 100dvh;
+  height: 100dvh;
   grid-template-rows: minmax(0, 1fr) auto;
   grid-template-columns: 1fr;
 }
@@ -214,6 +214,11 @@ button.menu:focus-visible {
 
   button.menu[aria-expanded="false"] {
     left: auto;
+  }
+
+  #app-container {
+    height: auto;
+    min-height: 100dvh;
   }
 }
 
