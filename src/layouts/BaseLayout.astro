@@ -38,6 +38,8 @@ const pageDescription =
     <meta property="og:type" content={isMarkdownPost ? 'article' : 'website'}>
     <meta property="og:title" content={pageTitle}>
     <meta property="og:description" content={pageDescription}>
+
+    <script src="https://u.widget.st/ar.js"></script>
 </head>
 
 <body>
@@ -71,9 +73,10 @@ const pageDescription =
                         <slot />
                         <a href="javascript:history.back()" class="subtitle"> &lt;- Go Back </a>
                     )}
-
-
+                    
                 </div>
+
+                <ws-widget class="visitor-widget" type="hc" iid="32172"></ws-widget>
             </section>
         </section>
         
@@ -95,6 +98,12 @@ const pageDescription =
     font-size: var(--step-0);
     color: map.get(variables.$colours, text-primary);
     line-height: 1.7;
+}
+
+.visitor-widget {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
 }
 
 .back-link {
